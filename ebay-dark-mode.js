@@ -1,6 +1,8 @@
 // ==UserScript==
 // @name        eBay Dark Mode
 // @namespace   ebay-dark-mode
+// @description A dark mode look for eBay
+// @author      DeviousD4n
 // @include     https://*.ebay.*/*
 // @match       https://itm.ebaydesc.com/*
 // @run-at      document-start
