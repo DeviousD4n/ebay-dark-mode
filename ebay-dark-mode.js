@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name        eBay Dark Mode
-// @namespace   ebay-dark-mode
+// @namespace   https://github.com/DeviousD4n/ebay-dark-mode/
 // @description A dark mode look for eBay
 // @author      DeviousD4n
 // @include     https://*.ebay.*/*
